@@ -1,0 +1,18 @@
+[
+    {
+        "email": "test@example.com",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi"
+    },
+    {
+        "email": "admin@example.com",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi"
+    },
+    {
+        "email": "newuser@example.com",
+        "password": "$2y$10$9Ln9Ry9vKOuO0cw1RJR0heDm1kVZRJVq0m\/suavaH0TMGTs0Z\/cRG"
+    },
+    {
+        "email": "ayush@gmail.com",
+        "password": "$2y$10$k6GqHLk.H0Spt9fSnSzhAeYhLSq3cYwAiV2fc6GPROip89tO1LAmW"
+    }
+]
